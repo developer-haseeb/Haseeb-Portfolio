@@ -1,8 +1,10 @@
 # Abdul Haseeb Shahzad — Portfolio
 
-A responsive, interactive portfolio for AI and full-stack projects, featuring six GitHub projects, animated project media, a personal introduction and social links.
+A responsive, interactive portfolio for AI and full-stack projects, featuring seven GitHub projects, animated project media, a personal introduction and social links.
 
 [Visit the live portfolio](https://abdul-haseeb-portfolio.teach-world-0454.chatgpt.site)
+
+![Portfolio homepage preview](assets/portfolio-preview.jpg)
 
 ## Built with
 
