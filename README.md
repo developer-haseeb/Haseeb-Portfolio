@@ -1,23 +1,12 @@
-# Abdul Haseeb Shahzad — Portfolio
+# Abdul Haseeb · Portfolio
 
-A responsive, interactive portfolio for AI and full-stack projects, featuring seven GitHub projects, animated project media, a personal introduction and social links.
+Responsive portfolio for Abdul Haseeb Shahzad, an Artificial Intelligence student at Superior University, Lahore. The gallery separates public GitHub repositories, independent prototypes, and university projects in development.
 
-[Visit the live portfolio](https://abdul-haseeb-portfolio.teach-world-0454.chatgpt.site)
+- Real project screenshots or recorded demonstrations, with status and media captions.
+- Portrait-led entrance; keyboard-accessible project details; reduced-motion support.
+- Downloadable résumé in Word and PDF.
+- GitHub Pages deployment: https://developer-haseeb.github.io/Haseeb-Portfolio/
 
-![Portfolio homepage preview](assets/portfolio-preview.jpg)
+Run locally with `python -m http.server 8000` and open `http://localhost:8000/`.
 
-## Built with
-
-HTML · CSS · JavaScript
-
-## Run locally
-
-Open `index.html` in your browser, or run:
-
-```sh
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
-
-Project screenshots and the recorded video are drawn from the linked projects; two illustrative preview graphics are labeled in the portfolio.
+Private source packages and private prototype URLs are not included. Campus images depict an early reference model, not a verified campus survey.
